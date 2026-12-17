@@ -4,6 +4,10 @@ const getBrowser = (): 'Opera' | 'Chrome' | 'Firefox' | 'Safari' | 'IE' | 'Edge'
   if (ua.indexOf('Opera') > -1) {
     return 'Opera'
   }
+  // Edge UAs also contain "Chrome", so Edge has to be tested first.
+  if (ua.indexOf('Edge') > -1 || ua.indexOf('Edg/') > -1) {
+    return 'Edge'
+  }
   if (ua.indexOf('Chrome') > -1) {
     return 'Chrome'
   }
@@ -18,9 +22,6 @@ const getBrowser = (): 'Opera' | 'Chrome' | 'Firefox' | 'Safari' | 'IE' | 'Edge'
   }
   if (ua.indexOf('Trident') > -1) {
     return 'IE'
-  }
-  if (ua.indexOf('Edge' || 'Chrome') > -1) {
-    return 'Edge'
   }
   return 'Unknown'
 }
