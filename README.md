@@ -1,3 +1,13 @@
+> **Attribution:** This repository is a personal modified copy of
+> [chathub-dev/chathub](https://github.com/chathub-dev/chathub)
+> (GPL-3.0; see `LICENSE`), the multi-chatbot browser extension by
+> wong2 and upstream contributors — not an original project by Tawfik.
+> Tawfik's changes are a privacy-focused minimal build (tracking/phone-home
+> removed, premium gating removed in this personal GPL build), a Gemini bot
+> integration update, and an Android WebView APK port with a standalone
+> mobile UI and GitHub Actions release builds. The upstream extension,
+> architecture, store listing, and prompt library remain upstream's work.
+
 <p align="center">
     <img src="./src/assets/icon.png" width="150">
 </p>
